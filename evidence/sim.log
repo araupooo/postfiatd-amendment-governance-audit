@@ -1,0 +1,106 @@
+case=enablement validators=35 threshold=24 post_fix=True final_state=enabled
+  interval=0 votes=30 threshold=24 held=1 state=majority
+  interval=1 votes=30 threshold=24 held=2 state=majority
+  interval=2 votes=30 threshold=24 held=3 state=majority
+  interval=3 votes=30 threshold=24 held=4 state=majority
+  interval=4 votes=30 threshold=24 held=5 state=majority
+  interval=5 votes=30 threshold=24 held=6 state=majority
+  interval=6 votes=30 threshold=24 held=7 state=majority
+  interval=7 votes=30 threshold=24 held=8 state=majority
+  interval=8 votes=30 threshold=24 held=9 state=majority
+  interval=9 votes=30 threshold=24 held=10 state=majority
+  interval=10 votes=30 threshold=24 held=11 state=majority
+  interval=11 votes=30 threshold=24 held=12 state=majority
+  interval=12 votes=30 threshold=24 held=13 state=majority
+  interval=13 votes=30 threshold=24 held=14 state=enabled
+  interval=14 votes=30 state=enabled note=one-way-no-disable
+  interval=15 votes=30 state=enabled note=one-way-no-disable
+case=enablement events_sha256=5622deb666c7851aa560845f1a9c0126abfaf6cbf4e1c836de97f6f23c40b50b
+case=veto validators=35 threshold=24 post_fix=True final_state=proposed
+  interval=0 votes=30 state=vetoed note=server-does-not-vote
+  interval=1 votes=30 state=vetoed note=server-does-not-vote
+  interval=2 votes=30 state=vetoed note=server-does-not-vote
+  interval=3 votes=30 state=vetoed note=server-does-not-vote
+  interval=4 votes=30 state=vetoed note=server-does-not-vote
+  interval=5 votes=30 state=vetoed note=server-does-not-vote
+  interval=6 votes=30 state=vetoed note=server-does-not-vote
+  interval=7 votes=30 state=vetoed note=server-does-not-vote
+  interval=8 votes=30 state=vetoed note=server-does-not-vote
+  interval=9 votes=30 state=vetoed note=server-does-not-vote
+  interval=10 votes=30 state=vetoed note=server-does-not-vote
+  interval=11 votes=30 state=vetoed note=server-does-not-vote
+  interval=12 votes=30 state=vetoed note=server-does-not-vote
+  interval=13 votes=30 state=vetoed note=server-does-not-vote
+  interval=14 votes=30 state=vetoed note=server-does-not-vote
+  interval=15 votes=30 state=vetoed note=server-does-not-vote
+case=veto events_sha256=76f282e8021713fc6b67a550d4268162b4c007619d503dd335ed195c57551f4c
+case=split-vote-stall validators=35 threshold=24 post_fix=True final_state=proposed
+  interval=0 votes=20 threshold=24 state=proposed note=below-threshold
+  interval=1 votes=25 threshold=24 held=1 state=majority
+  interval=2 votes=20 threshold=24 state=proposed note=below-threshold
+  interval=3 votes=25 threshold=24 held=1 state=majority
+  interval=4 votes=20 threshold=24 state=proposed note=below-threshold
+  interval=5 votes=25 threshold=24 held=1 state=majority
+  interval=6 votes=20 threshold=24 state=proposed note=below-threshold
+  interval=7 votes=25 threshold=24 held=1 state=majority
+  interval=8 votes=20 threshold=24 state=proposed note=below-threshold
+  interval=9 votes=25 threshold=24 held=1 state=majority
+  interval=10 votes=20 threshold=24 state=proposed note=below-threshold
+  interval=11 votes=25 threshold=24 held=1 state=majority
+  interval=12 votes=20 threshold=24 state=proposed note=below-threshold
+  interval=13 votes=25 threshold=24 held=1 state=majority
+  interval=14 votes=20 threshold=24 state=proposed note=below-threshold
+  interval=15 votes=25 threshold=24 held=1 state=majority
+  interval=16 votes=20 threshold=24 state=proposed note=below-threshold
+  interval=17 votes=25 threshold=24 held=1 state=majority
+  interval=18 votes=20 threshold=24 state=proposed note=below-threshold
+  interval=19 votes=25 threshold=24 held=1 state=majority
+case=split-vote-stall events_sha256=4427983d7d88bbbdc8644f8593a95c0f03604d6940b27e9143c9110ed4131d60
+case=retired-enabled validators=35 threshold=24 post_fix=True final_state=enabled
+  interval=0 votes=0 state=enabled note=one-way-no-disable
+  interval=1 votes=0 state=enabled note=one-way-no-disable
+  interval=2 votes=0 state=enabled note=one-way-no-disable
+case=retired-enabled events_sha256=b3058da496a8af32a4f19482c190d436351dc7338b3d8f0932bf8fc8be1e9ea4
+case=unsupported-enabled validators=35 threshold=24 post_fix=True final_state=amendment-blocked
+  interval=0 votes=30 threshold=24 held=1 state=majority
+  interval=1 votes=30 threshold=24 held=2 state=majority
+  interval=2 votes=30 threshold=24 held=3 state=majority
+  interval=3 votes=30 threshold=24 held=4 state=majority
+  interval=4 votes=30 threshold=24 held=5 state=majority
+  interval=5 votes=30 threshold=24 held=6 state=majority
+  interval=6 votes=30 threshold=24 held=7 state=majority
+  interval=7 votes=30 threshold=24 held=8 state=majority
+  interval=8 votes=30 threshold=24 held=9 state=majority
+  interval=9 votes=30 threshold=24 held=10 state=majority
+  interval=10 votes=30 threshold=24 held=11 state=majority
+  interval=11 votes=30 threshold=24 held=12 state=majority
+  interval=12 votes=30 threshold=24 held=13 state=majority
+  interval=13 votes=30 threshold=24 held=14 state=amendment-blocked
+  interval=14 votes=30 threshold=24 held=15 state=amendment-blocked
+  interval=15 votes=30 threshold=24 held=16 state=amendment-blocked
+case=unsupported-enabled events_sha256=9e556c9721846b2141fb962793f819341c6716a264943f46dbd95eff3c2c6334
+case=pre-fix-threshold validators=35 threshold=28 post_fix=False final_state=proposed
+  interval=0 votes=25 threshold=28 state=proposed note=below-threshold
+  interval=1 votes=25 threshold=28 state=proposed note=below-threshold
+  interval=2 votes=25 threshold=28 state=proposed note=below-threshold
+  interval=3 votes=25 threshold=28 state=proposed note=below-threshold
+  interval=4 votes=25 threshold=28 state=proposed note=below-threshold
+  interval=5 votes=25 threshold=28 state=proposed note=below-threshold
+  interval=6 votes=25 threshold=28 state=proposed note=below-threshold
+  interval=7 votes=25 threshold=28 state=proposed note=below-threshold
+  interval=8 votes=25 threshold=28 state=proposed note=below-threshold
+  interval=9 votes=25 threshold=28 state=proposed note=below-threshold
+  interval=10 votes=25 threshold=28 state=proposed note=below-threshold
+  interval=11 votes=25 threshold=28 state=proposed note=below-threshold
+  interval=12 votes=25 threshold=28 state=proposed note=below-threshold
+  interval=13 votes=25 threshold=28 state=proposed note=below-threshold
+  interval=14 votes=25 threshold=28 state=proposed note=below-threshold
+  interval=15 votes=25 threshold=28 state=proposed note=below-threshold
+case=pre-fix-threshold events_sha256=5f524c764afc5bdf16ec725c1bb4bcb2fb484002a62eda2399066e040028fafb
+result case=enablement final=enabled expected=enabled
+result case=pre-fix-threshold final=proposed expected=proposed
+result case=retired-enabled final=enabled expected=enabled
+result case=split-vote-stall final=proposed expected=proposed
+result case=unsupported-enabled final=amendment-blocked expected=amendment-blocked
+result case=veto final=proposed expected=proposed
+simulator=PASS
